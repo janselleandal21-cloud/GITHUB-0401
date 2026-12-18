@@ -14,6 +14,6 @@ jobs:
 
       - name: Deploy public files to VM
         run: |
-          TARGET="/var/www/student04/proj-04/public"
+          TARGET="/var/www/student04/GITHUB-0401"
           mkdir -p "$TARGET"
           rsync -av --delete ./public/ "$TARGET/"
